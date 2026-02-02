@@ -2,6 +2,8 @@
 
 A comprehensive Windows activation management system consisting of a native WPF desktop application, full-stack web platform, and self-hosted backend API.
 
+![KeyPunch Activator Preview](docs/assets/preview.png)
+
 ## Projects
 
 This repository contains three main projects:
