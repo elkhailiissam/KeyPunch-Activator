@@ -1,0 +1,39 @@
+# OS files
+.DS_Store
+.DS_Store?
+._*
+.Spotlight-V100
+.Trashes
+ehthumbs.db
+Thumbs.db
+Desktop.ini
+
+# IDE
+.vs/
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+.project
+.classpath
+.settings/
+
+# Temporary files
+*.tmp
+*.log
+*.cache
+*.bak
+*.orig
+
+# Build artifacts
+artifacts/
+dist/
+build/
+*.exe
+*.dll
+*.pdb
+bin/
+obj/
+.nuget-cache/
+

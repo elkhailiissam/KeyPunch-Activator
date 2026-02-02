@@ -1,0 +1,35 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>WinExe</OutputType>
+    <TargetFramework>net8.0-windows10.0.19041.0</TargetFramework>
+    <UseWPF>true</UseWPF>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <SupportedOSPlatformVersion>10.0.17763.0</SupportedOSPlatformVersion>
+    <RuntimeIdentifiers>win-x64;win-x86;win-arm64</RuntimeIdentifiers>
+    <!-- Framework-dependent: smaller file (~5-10MB) but requires .NET 8 Runtime installed -->
+    <SelfContained>false</SelfContained>
+    <PublishSingleFile>true</PublishSingleFile>
+    <PublishReadyToRun>true</PublishReadyToRun>
+    
+    <!-- Assembly Information -->
+    <AssemblyTitle>KeyPunch Activator</AssemblyTitle>
+    <AssemblyDescription>Windows 11 Pro Activation Tool - Official Microsoft License Activation Utility</AssemblyDescription>
+    <AssemblyCompany>KeyPunch</AssemblyCompany>
+    <AssemblyProduct>KeyPunch Activator</AssemblyProduct>
+    <AssemblyCopyright>Copyright © 2025 KeyPunch. All rights reserved.</AssemblyCopyright>
+    <AssemblyVersion>2.4.0.0</AssemblyVersion>
+    <FileVersion>2.4.0.0</FileVersion>
+    <ApplicationIcon>Assets\app-icon.ico</ApplicationIcon>
+    <NeutralLanguage>en-US</NeutralLanguage>
+    <GenerateDocumentationFile>false</GenerateDocumentationFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <Resource Include="Assets\app-icon.png" />
+    <Resource Include="Assets\windows-icon.png" />
+  </ItemGroup>
+
+</Project>
+
